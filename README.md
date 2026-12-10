@@ -9,8 +9,9 @@ normalization, deduplication, idempotency, and async pipelines.
 
 ## Status
 
-**Phase 0 — Foundations.** Repo, tooling, local stack, CI, and observability skeleton.
-No domain code yet. See the phase map in `project.md` Part V.
+**Phase 3 — Dedup & reimport.** HTTP API, parser SDK (Trivy/Kubescape/Generic),
+hashing/normalization, same- and cross-tool dedup, and set-based reimport with a parity
+harness are in place. See the phase map in `project.md` Part V.
 
 ## Stack
 
