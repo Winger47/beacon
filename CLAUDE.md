@@ -56,5 +56,14 @@ Everything else Claude may implement, after explaining the plan.
   with numbers. A phase is not done until its exit criteria pass.
 
 ## Commands
-(fill in as they are created)
-- make up / make down / make test / make lint / make migrate / make seed
+- `make up` / `make down` — start / stop the local stack
+- `make ps` / `make logs` — show running services / tail logs
+- `make test` — all tests; `make test-py` / `make test-go` / `make test-web` per stack
+- `make lint` — all linters; `make lint-py` / `make lint-go` / `make lint-web` per stack
+- `make migrate` / `make migrate-down` — apply / roll back DB migrations
+- `make seed` — load seed data
+- `make parity` — run the reimport parity harness
+- `make proto` / `make openapi` — regenerate protobuf / OpenAPI artifacts
+- `make api-run` — run core-api locally
+- `make clean` — remove build artifacts
+- `make help` — list all targets
